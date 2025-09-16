@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "bootstrap-icons/font/bootstrap-icons.css"; // for login icon
+import "bootstrap-icons/font/bootstrap-icons.css"; 
 
 function App() {
   const [form, setForm] = useState({
@@ -27,6 +27,7 @@ function App() {
       id="login-page"
       className="d-flex justify-content-center align-items-center vh-100 bg-light w-100"
     >
+      
       <div className="card p-4 shadow-lg" style={{ width: "350px" }}>
         {/* Login Icon */}
         <div className="text-center mb-3">
@@ -64,7 +65,7 @@ function App() {
             />
           </div>
 
-          {/* Remember Me */}
+          {/* Remember Me checkbox*/}
           <div className="form-check mb-3">
             <input
               type="checkbox"
@@ -77,7 +78,7 @@ function App() {
             <label htmlFor="remember" className="form-check-label">Remember Me</label>
           </div>
 
-          {/* Go to Page Dropdown */}
+          {/*Dropdown */}
           <div className="mb-3">
             <label htmlFor="go-to-page" className="form-label">Go to Page</label>
             <select
@@ -95,7 +96,7 @@ function App() {
             </select>
           </div>
 
-          {/* Submit Button */}
+          {/* Login Button */}
           <button type="submit" id="login-button" className="btn btn-primary w-100">
             Login
           </button>
@@ -108,7 +109,7 @@ function App() {
           </div>
         </form>
 
-        {/* Footer */}
+        {/* Akni-Mycompanyfooter */}
         <div className="mt-4 text-center">
           <small id="copyright">
             © 2025{" "}
